@@ -12,6 +12,8 @@ from app.core.redis import close_redis, get_redis
 from app.utils.pagination import success_response
 
 
+import utils.transport
+import utils.session
 @asynccontextmanager
 async def lifespan(_app: FastAPI):
     setup_logging()
